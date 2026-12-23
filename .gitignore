@@ -1,0 +1,37 @@
+# Allow only reviewed documentation and source code in this working tree.
+*
+!*/
+!/.gitignore
+!/README.md
+!/INPUTS.md
+!/requirements.txt
+!/requirements-panel.txt
+!/run_local.py
+!/tests/*.py
+!/analysis/**/*.py
+!/visualization/**/*.py
+!/visualization/**/requirements.txt
+!/visualization/**/LICENSE*.txt
+!/visualization/**/README.md
+!/visualization/**/NOTICE*.txt
+!/visualization/**/NOTICE
+!/visualization/**/LICENSE
+!/visualization/*.md
+
+# Explicit exclusions even for files with source-like names.
+/inputs/
+/.venv*/
+/.env*
+**/__pycache__/
+**/data/
+**/logs/
+**/tables/
+**/models/
+**/results/
+**/figures/
+**/Figures/
+**/plots/
+**/cache/
+**/private/
+**/exports/
+
